@@ -1,0 +1,28 @@
+﻿Analysis,Data file,k,CI method,jamovi estimate (z),Python estimate (z),jamovi 95% CI (z),Python 95% CI (z),jamovi tau2,Python tau2,jamovi I2 (%),Python I2 (%),jamovi Q,Python Q,Agreement
+Figure 2 / Table 3: executive function (5 cohorts),01_Executive_function_strict.csv,5,Wald (standard),-0.0327,-0.0327,-0.126 to 0.060,-0.126 to 0.060,0.0102,0.0102,95.43,95.43,45.792,45.792,Agreed
+Figure 3 / Table 3: global cognition (6 cohorts),02_Global_cognition.csv,6,Wald (standard),-0.0442,-0.0442,-0.095 to 0.007,-0.095 to 0.006,0.0034,0.0034,91.49,91.49,31.617,31.617,Agreed
+Figure 4 / Table 3: processing speed (5 cohorts),03_Processing_speed.csv,5,Wald (standard),-0.0224,-0.0224,-0.066 to 0.021,-0.066 to 0.021,0.0014,0.0014,72.65,72.69,18.083,18.083,Agreed
+Figure 5 / Table 3: memory (8 cohorts),04_Memory.csv,8,Wald (standard),-0.0298,-0.0298,-0.054 to -0.005,-0.054 to -0.005,7e-04,0.0007,64.79,64.78,21.17,21.17,Agreed
+Figure 6 and Figure 7: broader EF-related pool (9 cohorts),05_EF_related_broad_9_cohorts.csv,9,Wald (standard),-0.0243,-0.0243,-0.073 to 0.024,-0.073 to 0.024,0.0046,0.0046,92.22,92.22,61.796,61.795,Agreed
+Figure 6 and Figure 7: broader EF-related pool (9 cohorts),05_EF_related_broad_9_cohorts.csv,9,Knapp-Hartung,-0.0243,-0.0243,-0.085 to 0.036,-0.085 to 0.036,0.0046,0.0046,92.22,92.22,61.796,61.795,Agreed
+"EF strict, MIDUS represented by Chen et al. (2022)",S01_EF_strict_Chen_instead_of_DAmico.csv,5,Knapp-Hartung,-0.0427,-0.0427,-0.147 to 0.062,-0.147 to 0.062,0.0052,0.0052,92.46,92.46,31.235,31.235,Agreed
+"EF strict, Paolillo men and women entered separately",S02_EF_strict_Paolillo_men_women_separate.csv,6,Wald (standard),-0.0649,-0.0649,-0.203 to 0.073,-0.203 to 0.073,0.0273,0.0273,97.81,97.81,58.575,58.575,Agreed
+"EF strict, without Li et al. (2025)",S03_EF_strict_without_Li.csv,4,Wald (standard),-0.0295,-0.0295,-0.153 to 0.094,-0.153 to 0.094,0.0146,0.0146,94.51,94.51,31.548,31.548,Agreed
+"EF strict, without Li et al. (2025)",S03_EF_strict_without_Li.csv,4,Knapp-Hartung,-0.0295,-0.0295,-0.235 to 0.176,-0.235 to 0.176,0.0146,0.0146,94.51,94.51,31.548,31.548,Agreed
+"EF strict, Li et al. (2025) whole sample N = 10,893",S04_EF_strict_Li_N10893.csv,5,Knapp-Hartung,-0.0301,-0.0301,-0.166 to 0.106,-0.166 to 0.106,0.01,0.01,95.87,95.86,43.518,43.518,Agreed
+"Broad EF-related pool, primary (9 cohorts)",S05_EF_broad_primary.csv,9,Knapp-Hartung,-0.0243,-0.0243,-0.085 to 0.036,-0.085 to 0.036,0.0046,0.0046,92.22,92.22,61.796,61.795,Agreed
+"Broad EF-related, Paolillo men and women separate",S06_EF_broad_Paolillo_separate.csv,10,Knapp-Hartung,-0.0384,-0.0384,-0.129 to 0.052,-0.129 to 0.052,0.0103,0.0103,95.94,95.93,74.579,74.579,Agreed
+"Broad EF-related, Estrella word fluency instead of digit symbol",S07_EF_broad_WordFluency_instead_of_DigitSymbol.csv,9,Knapp-Hartung,-0.0224,-0.0224,-0.082 to 0.038,-0.082 to 0.038,0.0044,0.0044,91.95,91.94,57.128,57.128,Agreed
+"Broad EF-related, Crook (2018) added (general ability)",S08_EF_broad_with_Crook.csv,10,Knapp-Hartung,-0.0321,-0.0321,-0.088 to 0.024,-0.088 to 0.024,0.0047,0.0047,91.88,91.88,68.315,68.315,Agreed
+"Broad EF-related, MIDUS represented by Chen et al. (2022)",S09_EF_broad_Chen_instead_of_DAmico.csv,9,Knapp-Hartung,-0.0289,-0.0289,-0.076 to 0.018,-0.076 to 0.018,0.0023,0.0023,86.14,86.12,47.301,47.3,Agreed
+"Broad EF-related, without Li et al. (2025)",S10_EF_broad_without_Li.csv,8,Knapp-Hartung,-0.0209,-0.0209,-0.092 to 0.050,-0.092 to 0.050,0.0054,0.0054,91.84,91.84,52.128,52.128,Agreed
+"Broad EF-related, Li et al. (2025) whole sample N = 10,893",S11_EF_broad_Li_N10893.csv,9,Knapp-Hartung,-0.0227,-0.0227,-0.083 to 0.037,-0.083 to 0.037,0.0044,0.0044,92.78,92.77,59.536,59.536,Agreed
+"Broad EF-related, without Paolillo et al. (2023)",S12_EF_broad_without_Paolillo.csv,8,Knapp-Hartung,-0.0103,-0.0103,-0.062 to 0.041,-0.062 to 0.041,0.0031,0.0031,89.91,89.91,53.157,53.157,Agreed
+Subgroup: perceived stress cohorts only,S13_EF_broad_perceived_stress_only.csv,5,Knapp-Hartung,-0.0498,-0.0498,-0.151 to 0.051,-0.151 to 0.051,0.0044,0.0044,79.01,79.01,18.162,18.162,Agreed
+Subgroup: other stress measures,S14_EF_broad_other_stress_measures.csv,4,Knapp-Hartung,0.00152,0.0015,-0.121 to 0.124,-0.121 to 0.124,0.0054,0.0054,95.67,95.67,41.147,41.147,Agreed
+"Global cognition, Crook APOE strata entered separately",S15_Global_Crook_strata_separate.csv,7,Knapp-Hartung,-0.0498,-0.0498,-0.111 to 0.012,-0.111 to 0.012,0.0033,0.0033,89.61,89.61,32.076,32.075,Agreed
+"Global cognition, without Crook et al. (2018)",S16_Global_without_Crook.csv,5,Knapp-Hartung,-0.0337,-0.0337,-0.116 to 0.049,-0.116 to 0.049,0.0035,0.0035,92.67,92.67,28.13,28.13,Agreed
+"Global cognition, without Li et al. (2025)",S17_Global_without_Li.csv,5,Knapp-Hartung,-0.0379,-0.0379,-0.128 to 0.052,-0.128 to 0.052,0.0043,0.0042,91.16,91.16,23.408,23.408,Agreed
+"Processing speed, without Byrd et al. (2026)",S18_Speed_without_Byrd.csv,4,Knapp-Hartung,-0.0324,-0.0324,-0.100 to 0.035,-0.100 to 0.035,0.0014,0.0014,77.15,77.14,16.377,16.377,Agreed
+"Memory, MIDUS represented by Chen et al. (2022)",S19_Memory_Chen_instead_of_DAmico.csv,8,Knapp-Hartung,-0.0297,-0.0297,-0.062 to 0.002,-0.062 to 0.002,6e-04,0.0006,64.0,63.93,21.176,21.177,Agreed
+"Memory, without Li et al. (2025)",S20_Memory_without_Li.csv,7,Knapp-Hartung,-0.0191,-0.019,-0.047 to 0.009,-0.047 to 0.009,1e-04,0.0001,15.08,14.88,11.28,11.28,Agreed
